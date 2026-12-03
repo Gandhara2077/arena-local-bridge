@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T19:25:11.743Z",
+  "updated_at": "2026-12-03T00:34:30.493Z",
   "days": [
     {
       "date": "2026-09-16",
@@ -533,17 +533,24 @@
       "unique_views": 9,
       "clones": 10,
       "unique_clones": 9
+    },
+    {
+      "date": "2026-12-01",
+      "views": 23,
+      "unique_views": 15,
+      "clones": 13,
+      "unique_clones": 10
     }
   ],
   "latest_14_days": {
-    "captured_at": "2026-12-01T19:25:11.743Z",
+    "captured_at": "2026-12-03T00:34:30.493Z",
     "views": {
-      "count": 324,
-      "uniques": 107
+      "count": 333,
+      "uniques": 117
     },
     "clones": {
-      "count": 638,
-      "uniques": 133
+      "count": 640,
+      "uniques": 134
     }
   }
 }
