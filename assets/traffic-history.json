@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T14:56:44.865Z",
+  "updated_at": "2026-12-10T16:54:57.540Z",
   "days": [
     {
       "date": "2026-09-16",
@@ -592,7 +592,7 @@
     }
   ],
   "latest_14_days": {
-    "captured_at": "2026-12-09T14:56:44.865Z",
+    "captured_at": "2026-12-10T16:54:57.540Z",
     "views": {
       "count": 238,
       "uniques": 98
