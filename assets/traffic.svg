@@ -24,24 +24,24 @@
   </style>
   <rect x="0.5" y="0.5" width="959" height="599" rx="16" class="bg"/>
   <text x="54" y="48" class="title">Repository Traffic</text>
-  <text x="54" y="69" class="subtitle">Since 2026-09-16 · 84 daily records retained</text>
+  <text x="54" y="69" class="subtitle">Since 2026-09-16 · 85 daily records retained</text>
 
   <g>
     <rect x="54" y="94" width="198" height="92" rx="12" class="card"/>
     <text x="72" y="121" class="card-label">VIEWS · 14 DAYS</text>
-    <text x="72" y="153" class="card-value">238</text>
+    <text x="72" y="153" class="card-value">231</text>
 
     <rect x="264" y="94" width="198" height="92" rx="12" class="card"/>
     <text x="282" y="121" class="card-label">UNIQUE VISITORS</text>
-    <text x="282" y="153" class="card-value">98</text>
+    <text x="282" y="153" class="card-value">96</text>
 
     <rect x="474" y="94" width="198" height="92" rx="12" class="card"/>
     <text x="492" y="121" class="card-label">CLONES · 14 DAYS</text>
-    <text x="492" y="153" class="card-value">184</text>
+    <text x="492" y="153" class="card-value">197</text>
 
     <rect x="684" y="94" width="222" height="92" rx="12" class="card"/>
     <text x="702" y="121" class="card-label">UNIQUE CLONERS</text>
-    <text x="702" y="153" class="card-value">121</text>
+    <text x="702" y="153" class="card-value">127</text>
   </g>
 
 
@@ -63,8 +63,8 @@
       <line x1="92" y1="232.0" x2="906.0" y2="232.0" class="grid"/>
       <text x="82.0" y="235.0" text-anchor="end" class="scale">1,000</text>
 
-    <path d="M 92.0 357.9 L 166.0 282.7 L 240.0 253.0 L 314.0 320.5 L 388.0 330.5 L 462.0 341.6 L 536.0 327.9 L 610.0 332.9 L 684.0 336.2 L 758.0 332.8 L 832.0 341.2 L 906.0 344.8 L 906.0 358.0 L 92 358.0 Z" class="area"/>
-    <path d="M 92.0 357.9 L 166.0 282.7 L 240.0 253.0 L 314.0 320.5 L 388.0 330.5 L 462.0 341.6 L 536.0 327.9 L 610.0 332.9 L 684.0 336.2 L 758.0 332.8 L 832.0 341.2 L 906.0 344.8" class="line"/>
+    <path d="M 92.0 357.9 L 159.8 282.7 L 227.7 253.0 L 295.5 320.5 L 363.3 330.5 L 431.2 341.6 L 499.0 327.9 L 566.8 332.9 L 634.7 336.2 L 702.5 332.8 L 770.3 341.2 L 838.2 344.8 L 906.0 355.5 L 906.0 358.0 L 92 358.0 Z" class="area"/>
+    <path d="M 92.0 357.9 L 159.8 282.7 L 227.7 253.0 L 295.5 320.5 L 363.3 330.5 L 431.2 341.6 L 499.0 327.9 L 566.8 332.9 L 634.7 336.2 L 702.5 332.8 L 770.3 341.2 L 838.2 344.8 L 906.0 355.5" class="line"/>
 
     <text x="92" y="410" class="panel-title">Clones</text>
     <text x="92" y="426" class="panel-subtitle">Weekly totals repository clones</text>
@@ -84,9 +84,9 @@
       <line x1="92" y1="432.0" x2="906.0" y2="432.0" class="grid"/>
       <text x="82.0" y="435.0" text-anchor="end" class="scale">1,000</text>
 
-    <path d="M 92.0 555.4 L 166.0 449.9 L 240.0 437.2 L 314.0 539.0 L 388.0 542.1 L 462.0 539.6 L 536.0 544.0 L 610.0 541.1 L 684.0 543.4 L 758.0 488.4 L 832.0 546.9 L 906.0 545.9 L 906.0 558.0 L 92 558.0 Z" class="area"/>
-    <path d="M 92.0 555.4 L 166.0 449.9 L 240.0 437.2 L 314.0 539.0 L 388.0 542.1 L 462.0 539.6 L 536.0 544.0 L 610.0 541.1 L 684.0 543.4 L 758.0 488.4 L 832.0 546.9 L 906.0 545.9" class="line"/>
-  <text x="92.0" y="578" text-anchor="start" class="axis">2026-09-16</text><text x="462.0" y="578" text-anchor="middle" class="axis">2026-10-21</text><text x="906.0" y="578" text-anchor="end" class="axis">2026-12-02</text>
+    <path d="M 92.0 555.4 L 159.8 449.9 L 227.7 437.2 L 295.5 539.0 L 363.3 542.1 L 431.2 539.6 L 499.0 544.0 L 566.8 541.1 L 634.7 543.4 L 702.5 488.4 L 770.3 546.9 L 838.2 545.9 L 906.0 555.1 L 906.0 558.0 L 92 558.0 Z" class="area"/>
+    <path d="M 92.0 555.4 L 159.8 449.9 L 227.7 437.2 L 295.5 539.0 L 363.3 542.1 L 431.2 539.6 L 499.0 544.0 L 566.8 541.1 L 634.7 543.4 L 702.5 488.4 L 770.3 546.9 L 838.2 545.9 L 906.0 555.1" class="line"/>
+  <text x="92.0" y="578" text-anchor="start" class="axis">2026-09-16</text><text x="499.0" y="578" text-anchor="middle" class="axis">2026-10-28</text><text x="906.0" y="578" text-anchor="end" class="axis">2026-12-09</text>
 
   <text x="54" y="594" class="footer">Source: GitHub Repository Traffic API · daily history retained by this repository</text>
 </svg>
