@@ -24,16 +24,16 @@
   </style>
   <rect x="0.5" y="0.5" width="959" height="599" rx="16" class="bg"/>
   <text x="54" y="48" class="title">Repository Traffic</text>
-  <text x="54" y="69" class="subtitle">Since 2026-09-16 · 100 daily records retained</text>
+  <text x="54" y="69" class="subtitle">Since 2026-09-16 · 101 daily records retained</text>
 
   <g>
     <rect x="54" y="94" width="198" height="92" rx="12" class="card"/>
     <text x="72" y="121" class="card-label">VIEWS · 14 DAYS</text>
-    <text x="72" y="153" class="card-value">220</text>
+    <text x="72" y="153" class="card-value">207</text>
 
     <rect x="264" y="94" width="198" height="92" rx="12" class="card"/>
     <text x="282" y="121" class="card-label">UNIQUE VISITORS</text>
-    <text x="282" y="153" class="card-value">99</text>
+    <text x="282" y="153" class="card-value">97</text>
 
     <rect x="474" y="94" width="198" height="92" rx="12" class="card"/>
     <text x="492" y="121" class="card-label">CLONES · 14 DAYS</text>
@@ -41,7 +41,7 @@
 
     <rect x="684" y="94" width="222" height="92" rx="12" class="card"/>
     <text x="702" y="121" class="card-label">UNIQUE CLONERS</text>
-    <text x="702" y="153" class="card-value">164</text>
+    <text x="702" y="153" class="card-value">163</text>
   </g>
 
 
@@ -63,8 +63,8 @@
       <line x1="92" y1="232.0" x2="906.0" y2="232.0" class="grid"/>
       <text x="82.0" y="235.0" text-anchor="end" class="scale">1,000</text>
 
-    <path d="M 92.0 357.9 L 150.1 282.7 L 208.3 253.0 L 266.4 320.5 L 324.6 330.5 L 382.7 341.6 L 440.9 327.9 L 499.0 332.9 L 557.1 336.2 L 615.3 332.8 L 673.4 341.2 L 731.6 344.8 L 789.7 346.4 L 847.9 343.3 L 906.0 353.3 L 906.0 358.0 L 92 358.0 Z" class="area"/>
-    <path d="M 92.0 357.9 L 150.1 282.7 L 208.3 253.0 L 266.4 320.5 L 324.6 330.5 L 382.7 341.6 L 440.9 327.9 L 499.0 332.9 L 557.1 336.2 L 615.3 332.8 L 673.4 341.2 L 731.6 344.8 L 789.7 346.4 L 847.9 343.3 L 906.0 353.3" class="line"/>
+    <path d="M 92.0 357.9 L 150.1 282.7 L 208.3 253.0 L 266.4 320.5 L 324.6 330.5 L 382.7 341.6 L 440.9 327.9 L 499.0 332.9 L 557.1 336.2 L 615.3 332.8 L 673.4 341.2 L 731.6 344.8 L 789.7 346.4 L 847.9 343.3 L 906.0 352.6 L 906.0 358.0 L 92 358.0 Z" class="area"/>
+    <path d="M 92.0 357.9 L 150.1 282.7 L 208.3 253.0 L 266.4 320.5 L 324.6 330.5 L 382.7 341.6 L 440.9 327.9 L 499.0 332.9 L 557.1 336.2 L 615.3 332.8 L 673.4 341.2 L 731.6 344.8 L 789.7 346.4 L 847.9 343.3 L 906.0 352.6" class="line"/>
 
     <text x="92" y="410" class="panel-title">Clones</text>
     <text x="92" y="426" class="panel-subtitle">Weekly totals repository clones</text>
@@ -84,8 +84,8 @@
       <line x1="92" y1="432.0" x2="906.0" y2="432.0" class="grid"/>
       <text x="82.0" y="435.0" text-anchor="end" class="scale">1,000</text>
 
-    <path d="M 92.0 555.4 L 150.1 449.9 L 208.3 437.2 L 266.4 539.0 L 324.6 542.1 L 382.7 539.6 L 440.9 544.0 L 499.0 541.1 L 557.1 543.4 L 615.3 488.4 L 673.4 546.9 L 731.6 545.9 L 789.7 542.1 L 847.9 540.2 L 906.0 553.3 L 906.0 558.0 L 92 558.0 Z" class="area"/>
-    <path d="M 92.0 555.4 L 150.1 449.9 L 208.3 437.2 L 266.4 539.0 L 324.6 542.1 L 382.7 539.6 L 440.9 544.0 L 499.0 541.1 L 557.1 543.4 L 615.3 488.4 L 673.4 546.9 L 731.6 545.9 L 789.7 542.1 L 847.9 540.2 L 906.0 553.3" class="line"/>
+    <path d="M 92.0 555.4 L 150.1 449.9 L 208.3 437.2 L 266.4 539.0 L 324.6 542.1 L 382.7 539.6 L 440.9 544.0 L 499.0 541.1 L 557.1 543.4 L 615.3 488.4 L 673.4 546.9 L 731.6 545.9 L 789.7 542.1 L 847.9 540.2 L 906.0 552.0 L 906.0 558.0 L 92 558.0 Z" class="area"/>
+    <path d="M 92.0 555.4 L 150.1 449.9 L 208.3 437.2 L 266.4 539.0 L 324.6 542.1 L 382.7 539.6 L 440.9 544.0 L 499.0 541.1 L 557.1 543.4 L 615.3 488.4 L 673.4 546.9 L 731.6 545.9 L 789.7 542.1 L 847.9 540.2 L 906.0 552.0" class="line"/>
   <text x="92.0" y="578" text-anchor="start" class="axis">2026-09-16</text><text x="499.0" y="578" text-anchor="middle" class="axis">2026-11-04</text><text x="906.0" y="578" text-anchor="end" class="axis">2026-12-23</text>
 
   <text x="54" y="594" class="footer">Source: GitHub Repository Traffic API · daily history retained by this repository</text>
